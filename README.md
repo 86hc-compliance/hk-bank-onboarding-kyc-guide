@@ -27,24 +27,24 @@ An institutional compliance reference for Hong Kong corporate bank account openi
 
 ## 📂 二、银行 KYC/AML 审查必查的香港法定查册卷宗 (Statutory Dossier)
 
-依据香港金融管理局 (HKMA)《打击洗钱及恐怖分子资金筹集指引（认可机构适用）》，银行开户部门在审批企业账户时，会直接调取公司注册处 (CR) 及商业登记署 (BRO) 的官方存盘记录进行交叉比对：
+依据香港金融管理局 (HKMA)《打击洗钱及恐怖分子资金筹集指引（认可机构适用）》，银行开户部门在审批企业账户时，会直接调取公司注册处 (CR) 及商业登记署 (BRO) 的官方存档纪录进行交叉比对：
 
 1. **新设立未满 1 周年的香港法团**：
-   - 《公司注册证书》(Certificate of Incorporation, `CI`)
+   - 《公司注册证明书》(Certificate of Incorporation, `CI`)
    - 现行有效《商业登记证》(Business Registration Certificate, `BRC`)
    - **法团成立表格 (`Form NNC1`)**（必须附有公司注册处官方 ICRIS 条形码）
    - 公司章程细则 (`Articles of Association`)
 2. **成立已满 1 周年或以上的存续法团**：
    - 除上述设立文件外，**必须提供最近一期《周年申报表》(`Form NAR1`)**。
-   - 如历年发生过董事任免、股东转让或增发配股，须提供完整的 **`Form ND2A`**（更改公司秘书及董事通知书）、**`Form NSC1`**（股份配发申报表）及加盖印花税章之转让文书（Instrument of Transfer）。
+   - 如历年发生过董事任免、股东转让或增发配股，须提供完整的 **`Form ND2A`**（更改公司秘书及董事通知书）、**`Form NSC1`**（股份配发申报书）及加盖印花税章之转让文书（Instrument of Transfer）。
 3. **多层法人股东架构（穿透至最终实益拥有人 UBO）**：
    - 若香港公司由 BVI、开曼、新加坡或另一家香港公司控股，银行会要求提供每一层控股实体的官方查册报告（如 [新加坡 ACRA BizFile 开户指南](https://www.86hc.com/banking-guides/open-bank-account-with-singapore-acra-profile-guide)、香港 `NAR1/NNC1`），直至穿透识别持股 **25% 或以上** 的自然人最终实益拥有人（UBO）。
 
-👉 **缺失法定文件加急调取**：[86HC 官方存盘卷宗调阅中心 (`/samples`)](https://www.86hc.com/samples)
+👉 **缺失法定文件加急调取**：[86HC 官方存档文件调阅中心 (`/samples`)](https://www.86hc.com/samples)
 
 ---
 
-## ⚠️ 三、银行开户与日常维护高频拒批/冻卡风险排查
+## ⚠️ 三、银行开户与日常维护高频退件/账户受限风险排查
 
 1. **注册办事处地址异常或高风险共用地址排查**：
    - 若公司注册地址与已被列入制裁或洗钱黑名单的空壳公司高度重合，或中英文地址格式在商业登记证与公司注册处记录中不一致，极易触发银行系统预警。
@@ -64,4 +64,4 @@ An institutional compliance reference for Hong Kong corporate bank account openi
 - 📘 **[香港银行开户与账户维护知识专栏 (`/banking-guides`)](https://www.86hc.com/banking-guides)**
 - 🔍 **[香港公司查册中心 (`/company-search`)](https://www.86hc.com/company-search)** • 📑 **[商业登记证核验 (`/business-registration-search`)](https://www.86hc.com/business-registration-search)**
 
-> **合规免责声明**：恒诚商务有限公司（TCSP 牌照编号：`TC006431`）为合作银行授权转介渠道与合规材料预审机构。依据香港《银行业条例》（第 155 章），各持牌商业银行对账户开立拥有独立最终审批权。
+> **合规免责声明**：恒诚商务有限公司（CR No.: `2442486` · BRN: `66820292` · TCSP 牌照编号：`TC006431`）为合作银行授权转介渠道与合规材料预审机构。依据香港《银行业条例》（第 155 章），各持牌商业银行对账户开立拥有独立最终审批权。
